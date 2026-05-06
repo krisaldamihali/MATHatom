@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Blue Palette -->
+    <color name="brand_deep_blue">#0D47A1</color>
+    <color name="brand_primary_blue">#1976D2</color>
+    <color name="brand_light_blue">#42A5F5</color>
+    <color name="brand_accent_neon">#00E5FF</color>
+    <color name="brand_background">#F0F4F8</color>
+
+    <!-- Gradient Colors -->
+    <color name="grad_start">#08203E</color>
+    <color name="grad_end">#557C93</color>
+
+    <!-- Functional Colors -->
+    <color name="glass_white">#E6FFFFFF</color>
+    <color name="premium_shadow">#1A000000</color>
+    <color name="text_main">#102A43</color>
+    <color name="text_secondary">#486581</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
